@@ -10,7 +10,7 @@
       "tag": "Update",
       "summary": "Faster startup times, snow map rotation, and bug fixes.",
       "body": "We reduced cold-start load times by 35% and resolved a crash when switching audio devices in the lobby.",
-      "link": "https://example.com/changelog/1-4"
+      "link": null
     },
     {
       "id": "2026-11-15-maintenance",
